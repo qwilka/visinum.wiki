@@ -42,8 +42,8 @@ https://superuser.com/questions/1009969/how-to-extract-a-frame-out-of-a-video-ff
 http://dranger.com/ffmpeg/ffmpeg.html video Player in less Than 1000 Lines  
 fmpeg -ss 10.16 -vsync vfr -i "/home/develop/Projects/data/Skarv_2013/VisualWorks/Projects/18-F-5824_(SKL52)  /9821/DATA_201308151543410/201308151543410@Port.mpg" -y -frames:v 1 -qscale:v 1 ms10160_%03d.jpg  
 ffmpeg -i "/home/develop/Projects/data/Skarv_2013/VisualWorks/Projects/18-F-5824_(SKL52)/9821/DATA_201308151543410  /201308151543410@Port.mpg"  -vf "select=between(t\,149.08\,150.0)" -vsync vfr -qscale:v 1  t00000_%03d.jpg  
-# https://stackoverflow.com/questions/32117353/ffmpeg-how-to-get-start-time-and-start-pst-to-0  
-# https://superuser.com/questions/1167726/video-file-with-timestamps-starting-at-gt-zero-with-ffmpeg  
+https://stackoverflow.com/questions/32117353/ffmpeg-how-to-get-start-time-and-start-pst-to-0  
+https://superuser.com/questions/1167726/video-file-with-timestamps-starting-at-gt-zero-with-ffmpeg  
 https://github.com/kkroening/ffmpeg-python  
 http://trac.ffmpeg.org/wiki/FilteringGuide  
 https://wiki.multimedia.cx/index.php/FFmpeg_filter_HOWTO   
